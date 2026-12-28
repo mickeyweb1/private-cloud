@@ -5,7 +5,7 @@ const storageAccountSchema = new mongoose.Schema(
   {
     provider: {
       type: String,
-      enum: ["cloudflare-r2", "oracle-oci"],
+      enum: ["cloudflare-r2"],
       required: true,
       unique: true,
     },
