@@ -17,7 +17,7 @@ const fileSchema = new mongoose.Schema(
 
     storageProvider: {
       type: String,
-      enum: ["cloudflare-r2", "oracle-oci"],
+  enum: ["cloudflare-r2"],
       required: true,
     },
 
